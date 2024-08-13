@@ -1,5 +1,3 @@
-# Creating Dummy Plugins
-
 A Dummy plugin is a plugin that does "nothing". It is possible that some plugins are not needed in the current context, but they are required to build the plugin tree. In this case, you can create a dummy plugin that simply nests other plugins.
 
 
