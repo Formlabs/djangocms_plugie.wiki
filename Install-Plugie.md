@@ -1,4 +1,4 @@
-## Installation
+## Install Plugie
 
 Plugie is a Django app and installing it is as easy as any other. In this tutorial, we will cover the steps you need to take to get started.
 
