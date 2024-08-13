@@ -2,7 +2,7 @@
 
 This is the developer documentation. To get an overview of using Plugie, please take a look at the [README](https://github.com/Formlabs/djangocms_plugie) file.
 
-### [Quick Demo](https://github.com/Formlabs/djangocms_plugie/wiki/Quick-Demo)
+## [Quick Demo](https://github.com/Formlabs/djangocms_plugie/wiki/Quick-Demo)
 ![export](https://github.com/user-attachments/assets/ae9a3dd3-42b8-43cb-9111-ecddaba0d525)
 
 
