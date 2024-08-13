@@ -4,6 +4,6 @@ The pages in this section of the documentation are aimed to help you get started
 
 - [Installing Plugie](https://github.com/Formlabs/djangocms_plugie/wiki/Installing-Plugie)
 - [Creating Dummy Plugins](https://github.com/Formlabs/djangocms_plugie/wiki/Creating-Dummy-Plugins)
-- [Skipping Fields](https://github.com/Formlabs/djangocms_plugie/wiki/Skipping-Fields)
+- [Skip Fields](https://github.com/Formlabs/djangocms_plugie/wiki/Skip-Fields)
 - [Adding Custom Serializer/Deserializer Methods](https://github.com/Formlabs/djangocms_plugie/wiki/Adding-Custom-Serializer/Deserializer-Methods)
 
