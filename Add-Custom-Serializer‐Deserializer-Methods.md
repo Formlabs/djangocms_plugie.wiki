@@ -65,7 +65,7 @@ Luckily, Plugie provides some default methods for serializing and deserializing 
 
 Plugie allows you to create a `custom_methods` folder where you can place your custom serializer-deserializer methods. The methods should be placed in a file with any name, as long as it is a valid Python module name. The methods should be defined as classes that extend the `MethodBase` class and override the `serialize`, `deserialize`, and `type_names` methods.
 
-You can use [Plugie CLI]() command to create the `custom_methods` folder and copy the default methods. This will allow Plugie to work 'out-of-the-box' with most plugins that come with Django CMS. The command is as follows:
+You can use [Plugie CLI](https://github.com/Formlabs/djangocms_plugie/wiki/Plugie-CLI) command to create the `custom_methods` folder and copy the default methods. This will allow Plugie to work 'out-of-the-box' with most plugins that come with Django CMS. The command is as follows:
 
 ```bash
 plugie <project_dir>
@@ -82,4 +82,4 @@ This command also creates a `plugie_config.json` file in the project directory, 
 }
 ```
 
-Check out the [Plugie CLI]() documentation for more information about the CLI and [plugie_config.json]() documentation for more information about the configuration file.
+Check out the [Plugie CLI](https://github.com/Formlabs/djangocms_plugie/wiki/Plugie-CLI) documentation for more information about the CLI and [plugie_config.json]() documentation for more information about the configuration file.
