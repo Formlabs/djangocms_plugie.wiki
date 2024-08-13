@@ -68,7 +68,7 @@ Plugie allows you to create a `custom_methods` folder where you can place your c
 You can use [Plugie CLI]() command to create the `custom_methods` folder and copy the default methods. This will allow Plugie to work 'out-of-the-box' with most plugins that come with Django CMS. The command is as follows:
 
 ```bash
-Plugie <project_dir>
+plugie <project_dir>
 ```
 
 where `<project_dir>` is the directory where the project is located.
