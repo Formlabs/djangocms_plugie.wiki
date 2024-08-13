@@ -40,7 +40,7 @@ urlpatterns = [
 ]
 ```
 
-### Step 4: Set up Plugie with Plugie CLI
+### Step 4: Set up Plugie with [Plugie CLI](https://github.com/Formlabs/djangocms_plugie/wiki/Plugie-CLI)
 
 Plugie needs some quick setup to work properly. It expects a `plugie_config.json` file in your project's root directory. This file will contain the configuration for Plugie, such as the custom methods path, the dummy source/target plugins and a list of fields to skip when serializing/deserializing. 
 
@@ -62,7 +62,7 @@ Plugie needs some quick setup to work properly. It expects a `plugie_config.json
 
 Plugie also requires serializer/deserializer methods for each type of field in your models. We provide a set of default serializers/deserializers for the most common field types, but you can easily create your own or overrides the ones we provide. Refer to the [Add a Custom Serializer-Deserializer Method](https://github.com/Formlabs/djangocms_plugie/wiki/Add-Custom-Serializer%E2%80%90Deserializer-Methods) section for more information.
 
-For creating the configuration file and the custom methods, you can use the Plugie CLI. Run the following command:
+For creating the configuration file and the custom methods, you can use the [Plugie CLI](https://github.com/Formlabs/djangocms_plugie/wiki/Plugie-CLI). Run the following command:
 
 ```bash
 plugie <project_dir>
