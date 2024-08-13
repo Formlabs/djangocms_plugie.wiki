@@ -82,4 +82,4 @@ This command also creates a `plugie_config.json` file in the project directory, 
 }
 ```
 
-Check out the [Plugie CLI]() documentation for more information about the CLI and [Plugie Configuration]() documentation for more information about the configuration file.
+Check out the [Plugie CLI]() documentation for more information about the CLI and [plugie_config.json]() documentation for more information about the configuration file.
