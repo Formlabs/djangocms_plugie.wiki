@@ -6,3 +6,4 @@
         - [Skip Fields](https://github.com/Formlabs/djangocms_plugie/wiki/Skip-Fields)
         - [Add Custom Serializer-Deserializer Methods](https://github.com/Formlabs/djangocms_plugie/wiki/Add-Custom-Serializer%E2%80%90Deserializer-Methods)
     - [Plugie CLI](https://github.com/Formlabs/djangocms_plugie/wiki/Plugie-CLI)
+    - [References](https://github.com/Formlabs/djangocms_plugie/wiki/References)
