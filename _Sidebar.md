@@ -1,0 +1,7 @@
+- [Home](https://github.com/Formlabs/djangocms_plugie/wiki)
+    - Quick Demo
+    - [Tutorials](https://github.com/Formlabs/djangocms_plugie/wiki/Tutorials)
+        - [Install Plugie](https://github.com/Formlabs/djangocms_plugie/wiki/Install-Plugie)
+        - [Create Dummy Plugins](https://github.com/Formlabs/djangocms_plugie/wiki/Create-Dummy-Plugins)
+        - [Skip Fields](https://github.com/Formlabs/djangocms_plugie/wiki/Skip-Fields)
+        - [Add Custom Serializer-Deserializer Methods](https://github.com/Formlabs/djangocms_plugie/wiki/Add-Custom-Serializer%E2%80%90Deserializer-Methods)
