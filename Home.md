@@ -18,7 +18,7 @@ This is the developer documentation. To get an overview of using Plugie, please 
 
 Plugie comes with a simple CLI tool for setting up your project and make it work 'out-of-the-box' with Django CMS.
 
-## [Reference](https://github.com/Formlabs/djangocms_plugie/wiki/References)
+## [References](https://github.com/Formlabs/djangocms_plugie/wiki/References)
 
 Technical reference material, for
 
