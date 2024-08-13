@@ -14,3 +14,6 @@ This is the developer documentation. To get an overview of using Plugie, please 
 - configuring 
 - adding custom serializer/deserializer methods
 
+## [Plugie CLI](https://github.com/Formlabs/djangocms_plugie/wiki/Plugie-CLI)
+
+Plugie comes with a simple CLI tool for setting up your project and make it work 'out-of-the-box' with Django CMS.
