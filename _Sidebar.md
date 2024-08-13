@@ -1,5 +1,5 @@
 - [Home](https://github.com/Formlabs/djangocms_plugie/wiki)
-    - Quick Demo
+    - [Quick Demo](https://github.com/Formlabs/djangocms_plugie/wiki/Quick-Demo)
     - [Tutorials](https://github.com/Formlabs/djangocms_plugie/wiki/Tutorials)
         - [Install Plugie](https://github.com/Formlabs/djangocms_plugie/wiki/Install-Plugie)
         - [Create Dummy Plugins](https://github.com/Formlabs/djangocms_plugie/wiki/Create-Dummy-Plugins)
