@@ -1,6 +1,4 @@
-# Plugie CLI
-
-This is a simple CLI tool that allows you to configure Plugie and generate the necessary files to get started with your project.
+This simple CLI tool allows you to set up Plugie and copy the necessary files to get started with your project.
 
 ## Installation
 
