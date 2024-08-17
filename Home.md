@@ -23,6 +23,6 @@ Plugie comes with a simple CLI tool for setting up your project and make it work
 Technical reference material, for
 
 - commands
-- APIs
+- flowchart
 - custom methods
 - configuration 
