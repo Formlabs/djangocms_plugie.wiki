@@ -4,3 +4,4 @@ Technical reference material
 - [Configuring](https://github.com/Formlabs/djangocms_plugie/wiki/plugie_config.json)
 - [Flowchart](https://github.com/Formlabs/djangocms_plugie/wiki/Flowchart)
 - [Custom Methods](https://github.com/Formlabs/djangocms_plugie/wiki/Add-Custom-Serializer%E2%80%90Deserializer-Methods)
+- [Backward Compatibility]()
