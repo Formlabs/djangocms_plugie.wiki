@@ -33,7 +33,7 @@ The `type_names` property is a list of type names that the method can serialize 
 
 ## Example: `Datetime`
 
-In this example, we will create a custom serializer and deserializer method for the `datetime` class. We will create a `DateTimeSerializer` class that extends the `MethodBase` class and overrides the `serialize`, `deserialize`, and `type_names` methods.
+In this example, we will create a custom serializer and deserializer method for the `datetime` class. We will create a `DateTimeSerializer` class that extends the `MethodBase` class and overrides the `serialize`, `deserialize` methods.
 
 The `DateTimeSerializer` class will serialize a `datetime` object into a JSON object that contains the timestamp. The class will also deserialize a JSON object into a `datetime` object.
 
