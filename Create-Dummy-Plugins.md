@@ -62,4 +62,4 @@ If you already have a dummy plugin, Plugie allows you to easily specify which pl
 }
 ```
 
-Check the [documentation]() for more information on how to create and use the `plugie_config.json` file.
+Check the [documentation](https://github.com/Formlabs/djangocms_plugie/wiki/plugie_config.json) for more information on how to create and use the `plugie_config.json` file.
