@@ -23,7 +23,7 @@ This command will do the following:
 1. Create a `plugie/custom_methods` directory in your project directory, including a `default.py` file for serialization and deserialization of the most common data types.
 For more information on how to create custom methods, see the [Add Custom Serializer‐Deserializer Methods](https://github.com/Formlabs/djangocms_plugie/wiki/Add-Custom-Serializer%E2%80%90Deserializer-Methods)
 
-2. Create a `plugie_config.json` file in your project directory, which will contain the configuration for Plugie. Read more about the configuration options in the [plugie_config.json]() section.
+2. Create a `plugie_config.json` file in your project directory, which will contain the configuration for Plugie. Read more about the configuration options in the [plugie_config.json](https://github.com/Formlabs/djangocms_plugie/wiki/plugie_config.json) section.
 
 
 ## Available Commands
