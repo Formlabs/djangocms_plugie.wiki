@@ -59,7 +59,7 @@ class DateTimeSerializer(MethodBase):
         return datetime.fromtimestamp(timestamp)
 ```
 
-Luckily, Plugie provides some default methods for serializing and deserializing common types. You can see the full list of available methods in the [Default Methods]().
+Luckily, Plugie provides some default methods for serializing and deserializing common types. You can see the full list of available methods in the [Default Methods](https://github.com/Formlabs/djangocms_plugie/wiki/Default-Methods).
 
 ## Setting Up the Custom Serializer-Deserializer Methods
 
@@ -82,4 +82,4 @@ This command also creates a `plugie_config.json` file in the project directory, 
 }
 ```
 
-Check out the [Plugie CLI](https://github.com/Formlabs/djangocms_plugie/wiki/Plugie-CLI) documentation for more information about the CLI and [plugie_config.json]() documentation for more information about the configuration file.
+Check out the [Plugie CLI](https://github.com/Formlabs/djangocms_plugie/wiki/Plugie-CLI) documentation for more information about the CLI and [plugie_config.json](https://github.com/Formlabs/djangocms_plugie/wiki/plugie_config.json) documentation for more information about the configuration file.
