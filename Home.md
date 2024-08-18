@@ -22,7 +22,8 @@ Plugie comes with a simple CLI tool for setting up your project and make it work
 
 Technical reference material, for
 
-- commands
+- CLI commands
 - flowchart
-- custom methods
-- configuration 
+- custom and built-in methods
+- configuration
+- etc.
