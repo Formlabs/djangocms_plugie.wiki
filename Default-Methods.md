@@ -1,5 +1,7 @@
 Plugie can be set up using default methods for serializing and deserializing some of the most common types you will encounter in a plugin. Using [Plugie CLI](https://github.com/Formlabs/djangocms_plugie/wiki/Plugie-CLI) you create a `plugie/custom_methods` directory in your project directory, including a `default.py` file. 
 
+Differently from the [Built-in Serializers-Deserializers Methods]() that are not to be overridden, the default methods can be customized to fit your needs.
+
 ## Types
 The `default.py` file includes methods for serializing (and deserializing) the following types:
 
