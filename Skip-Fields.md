@@ -10,4 +10,4 @@ In this case, you can skip these fields by adding the `skip_fields` key to the `
 }
 ```
 
-The exporter will ignore these fields when exporting the plugin. Check the [documentation]() for more information on how to create and use the `plugie_config.json` file.
+The exporter will ignore these fields when exporting the plugin. Check the [documentation](https://github.com/Formlabs/djangocms_plugie/wiki/plugie_config.json) for more information on how to create and use the `plugie_config.json` file.
