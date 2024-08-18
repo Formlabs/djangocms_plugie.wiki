@@ -27,3 +27,5 @@
     </tr>
   </tbody>
 </table>
+
+If you see any issues with the compatibility table, please check the session [Reporting Bugs](https://github.com/Formlabs/djangocms_plugie/blob/main/CONTRIBUTING.md#reporting-bugs) before submitting a bug report.
