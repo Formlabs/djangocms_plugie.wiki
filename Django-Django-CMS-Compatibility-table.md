@@ -8,7 +8,6 @@
     </tr>
     <tr>
       <th><=3.6</th>
-      <th>3.7</th>
       <th>4.1</th>
     </tr>
   </thead>
@@ -17,12 +16,10 @@
       <td>0.1.x</td>
       <td> ✓ </td>
       <td>×</td>
-      <td>×</td>
     </tr>
     <tr>
       <td>1.0.x</td>
       <td>×</td>
-      <td> ✓ </td>
       <td> ✓ </td>
     </tr>
   </tbody>
