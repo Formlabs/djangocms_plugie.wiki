@@ -16,7 +16,9 @@ After activating your virtual environment, run the following command to install 
 pip install djangocms_plugie
 ```
 
-This will install Plugie and all its dependencies. 
+This will install Plugie and all its dependencies. Alternatively, you can check out [previous releases here](https://pypi.org/project/djangocms-plugie/#history). 
+
+**ATTENTION**: Make sure to read the README file of the respective release for specific instructions on how to install it and set it up. 
 
 ### Step 2: Add Plugie to your list of Installed Apps
 Now you can add Plugie to your Django project by adding it to the `INSTALLED_APPS` list in your django project's `settings.py` file:
@@ -35,7 +37,7 @@ You will also need to manually add the urls to your project's `urls.py` file. Ad
 ```python
 urlpatterns = [
     ...
-    url(r'^admin/', include('djangocms_plugie.urls')),
+    path('admin/', include('djangocms_plugie.urls')),
     ...
 ]
 ```
